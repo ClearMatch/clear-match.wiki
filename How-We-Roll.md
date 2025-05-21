@@ -1,7 +1,3 @@
-Here's a professional, easy-to-follow "How We Roll" page for your **Software Development Lifecycle**, based on your process:
-
----
-
 # 🌀 How We Roll: Software Development Lifecycle
 
 Welcome to our team’s guide for moving work from idea to production. This document outlines our step-by-step development process to keep everything smooth, transparent, and efficient. If you're ever unsure what to do next, refer to this guide.
