@@ -7,7 +7,7 @@ Welcome to our team’s guide for moving work from idea to production. This docu
 ## 🛠️ 1. Picking Up Work
 
 * When you're available to start new work, check in on **Slack**.
-* If nothing urgent is pending, head over to the [[Notion Project Board](https://www.notion.so/1fa0d102d049802f8afaede698a7f7d1?v=1fa0d102d049807d8a02000ccb87ea96)](https://www.notion.so/1fa0d102d049802f8afaede698a7f7d1?v=1fa0d102d049807d8a02000ccb87ea96).
+* If nothing urgent is pending, head over to the [Notion Project Board](https://www.notion.so/1fa0d102d049802f8afaede698a7f7d1?v=1fa0d102d049807d8a02000ccb87ea96)
 * Pull the topmost card from the **TODO** column.
 
 ---
