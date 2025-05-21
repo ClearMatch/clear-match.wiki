@@ -109,7 +109,3 @@ Welcome to our team’s guide for moving work from idea to production. This docu
 This guide is your go-to for building and shipping high-quality work. Stick to the flow, ask questions when needed, and document along the way.
 
 Let’s build great things!
-
----
-
-Would you like this turned into a Notion page or formatted as a PDF/Markdown for sharing?
