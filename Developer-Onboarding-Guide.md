@@ -1,8 +1,4 @@
-# Developer Onboarding Guide
-
 Welcome to the team! This guide will help you get set up and ready to contribute effectively.
-
----
 
 ## 1. Access Setup
 
