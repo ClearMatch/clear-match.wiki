@@ -11,7 +11,6 @@ Ensure you have access to all necessary tools and platforms:
 * **Supabase**: Obtain access if your role requires interaction with the database.
 * **HubSpot**: Request access if needed for your responsibilities.
 * **1Password**: Gain access to the team's password manager for secure credentials.
-* **Notion**: Access the project management board for task tracking and documentation.
 * **Figma**: Get access to design files and prototypes.
 
 ---
