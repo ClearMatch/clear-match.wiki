@@ -7,8 +7,8 @@ Welcome to our team’s guide for moving work from idea to production. This docu
 ## 🛠️ 1. Picking Up Work
 
 * When you're available to start new work, check in on **Slack**.
-* If nothing urgent is pending, head over to the [Notion Project Board](https://www.notion.so/1fa0d102d049802f8afaede698a7f7d1?v=1fa0d102d049807d8a02000ccb87ea96)
-* Pull the topmost card from the **TODO** column.
+* If nothing urgent is pending, head over to the [Github Project Board](https://github.com/orgs/ClearMatch/projects/1/views/1)
+* Pull the topmost card from the **Ready** column.
 
 ---
 
@@ -50,7 +50,7 @@ Welcome to our team’s guide for moving work from idea to production. This docu
   * Pull and rebase against `main`.
   * Squash commits into a **single feature commit**.
   * Include a short, descriptive title and a body with a **link to the Notion card**.
-* Move the card to **Needs Review** on Notion.
+* Move the card to **In Review**.
 
 ---
 
@@ -102,7 +102,7 @@ Welcome to our team’s guide for moving work from idea to production. This docu
 ## 🔍 11. Final Check & Done
 
 * Perform a **smoke test** on production.
-* If everything checks out, move the card to **DONE** in Notion.
+* If everything checks out, move the card to **DONE**.
 
 ---
 
